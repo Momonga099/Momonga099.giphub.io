@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(#1D1D24,#3b3b4a);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto 50px auto; /* centra y espacio abajo */
+}
+
+
+
+.card-wrapper {
+    max-width: 1100px;
+    margin: 0 60px 35px;
+    padding: 20px 10px;
+    overflow: hidden;
+}
+
+.card-list .card-item {
+    list-style: none;
+}
+
+.card-list .card-item .card-link {
+    user-select: none;
+    display: block;
+    background: #443c4d;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.2s ease;
+}
+
+.card-list .card-item .card-link:active {
+    cursor: grabbing;}
+
+.card-list .card-item .card-link:hover {
+border-color: #8964b5;
+}
+
+.card-list .card-link .card-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.card-list .card-link .badge {
+    color: #62529b;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    background: #dde4ff;
+    width: fit-content;
+    border-radius: 50px;
+}
+
+.card-list .card-link .badge.Plato-ceramica-conchita {
+    color:#1e377e ;
+    background: #dfe3f7;
+}
+
+.card-list .card-link .badge.Plato-ceramica-rectangular{
+    color:#162756 ;
+    background: #5e72d9;
+}
+
+.card-list .card-link .badge.Palitas-de-madera{
+    color:#401108 ;
+    background: #b67740;
+}
+
+.card-list .card-link .badge.Cuaderno-metalico{
+    color:#12726a ;
+    background: #dff6f7;
+}
+
+.card-list .card-link .badge.Cuaderno-de-osito{
+    color:#5d4802 ;
+    background: #f7e5df;
+}
+
+.card-list .card-link .badge.Cuaderno-cuadrado{
+    color:#4e4a00 ;
+    background: #ae983e;
+}
+
+.card-list .card-link .badge.Cuaderno-diseno{
+    color:#004e37 ;
+    background: #3ea3ae;
+}
+
+.card-list .card-link .badge.Cesto-de-ropa{
+    color:#4e2400 ;
+    background: #ae853e;
+}
+
+.card-list .card-link .badge.Cortina-de-bano{
+    color:#4e0048 ;
+    background: #ae3eae;
+}
+
+.card-list .card-link .badge.Aromatizante-gatito{
+    color:#2a4e00 ;
+    background: #a5d05c;
+}
+.card-list .card-link .badge.Dispenzador-rosa{
+    color:#4e0038 ;
+    background: #ae3e70;
+}
+.card-list .card-link .badge.Dispenzador-verde{
+    color:#004e46 ;
+    background: #58ae3e;
+}
+.card-list .card-link .badge.Rompecabeza-mini{
+    color:#545221 ;
+    background: #3eae92;
+}
+.card-list .card-link .badge.Cepillo-de-bano-rosa{
+    color:#4e002c ;
+    background: #d261d0;
+}
+
+.card-list .card-link .badge.Cepillo-de-bano-verde{
+    color:#004e07 ;
+    background: #61d285;
+}
+
+.card-list .card-link .badge.Soporte-de-toallas{
+    color:#3b3b3b ;
+    background: #ffffff;
+}
+
+.card-list .card-link .badge.Plato-ceramica-redondo{
+    color:#000000 ;
+    background: #636363;
+}
+
+.card-list .card-link .badge.Sombra-para-ojos{
+    color:#4e0000 ;
+    background: #d2b061;
+}
+
+.card-list .card-link .badge.Sombra-para-ojos-mini{
+    color:#4e002c ;
+    background: #d28e61;
+}
+
+.card-list .card-link .badge.Tapete-de-bano-rosa{
+    color:#27004e ;
+    background: #b861d2;
+}
+
+.card-list .card-link .badge.Tapete-de-bano-verde{
+    color:#004e30 ;
+    background: #61d2ac;
+}
+
+.card-list .card-link .Rompecabeza-con-numeros{
+    color:#4e3000 ;
+    background: #d2c961;
+}
+
+.card-list .card-link .Trapitos-de-cocina{
+    color:#002b4e ;
+    background: #7b61d2;
+}
+
+.card-list .card-link .Balerina-gatito{
+    color:#4e001e ;
+    background: #d27061;
+}
+
+
+
+
+.card-list .card-link .card-title {
+    font-size:  1.19rem;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.card-list .card-link .card-button {
+    display: flex;               /* hace flexbox para centrar */
+    align-items: center;         /* centra vertical */
+    justify-content: center;     /* centra horizontal */
+    height: 35px;
+    width: 35px;
+    color: #ffffff;
+    border-radius: 50%;
+    margin: 30px 0 5px;
+    background: none;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    transform: rotate(-45deg);
+    transition: 0.4s ease;
+    font-size: 24px;             /* ajusta tamaño del icono */
+    line-height: 1;              /* evita desplazamientos verticales */
+    text-align: center;          /* centra texto horizontal si no usa flex */
+}
+
+.card-list .card-link:hover .card-button {
+    color: #492181;
+    border: #85476e;
+}
+
+.card-wrapper .swiper-pagination-bullet {
+    height: 13px;
+    width: 13px;
+    opacity: 0.5;
+    background: #000000;
+}
+
+.card-wrapper .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+s
+.card-wrapper .swiper-slide-button {
+    color: #764c80;
+    margin-top: -35px;
+}
+
+@media  screen and (max-width: 768px) {
+    .card-wrapper {
+        margin: 0 10px 25px;
+    }
+
+
+    .card-wrapper .swiper-slide-button {
+        display: none;
+    }
+}

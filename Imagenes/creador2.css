@@ -1,0 +1,243 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fuentes */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #3b3b4a, #1D1D24);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 10px;
+  color: white;
+}
+
+/* Contenedor padre */
+.parent {
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 20px 40px;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px 20px;
+  background: rgba(29, 29, 36, 0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.logo h1 {
+  font-size: 26px;
+  font-weight: 500;
+  font-family: 'Great Vibes', cursive;
+  color: white;
+}
+
+/* Menú */
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  text-transform: uppercase;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.menu li a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffcafc;
+}
+
+/* Responsive menú */
+.menu-icon {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+    background: rgba(29, 29, 36, 0.95);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 20px 0;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+  }
+
+  #menu-toggle:checked + .menu-icon + .menu {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* CONTENIDO PERFIL */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Tarjeta perfil */
+.profile-card {
+  background: #443c4d;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  width: 280px;
+  padding: 25px 20px;
+  text-align: center;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.6s forwards;
+}
+
+.profile-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.profile-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.profile-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile-card:hover {
+  box-shadow: 0 14px 30px rgba(0,0,0,0.3);
+  transform: translateY(-10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Wrapper foto para animar flotación */
+.profile-pic-wrapper {
+  display: inline-block;
+  border-radius: 50%;
+  overflow: hidden;
+  width: 130px;
+  height: 130px;
+  margin-bottom: 18px;
+
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Foto perfil */
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover .profile-pic {
+  transform: scale(1.1);
+}
+
+/* Nombre perfil */
+.profile-card h2 {
+  margin-bottom: 15px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+/* Redes sociales */
+.social-links a {
+  margin: 0 15px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+  user-select: none;
+}
+
+.social-links a img {
+  width: 32px;
+  height: 32px;
+}
+
+.social-links a.facebook:hover {
+  transform: scale(1.2) rotate(-10deg);
+}
+
+.social-links a.whatsapp:hover {
+  transform: scale(1.2) rotate(10deg);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    gap: 25px;
+  }
+  .profile-card {
+    width: 90%;
+    max-width: 350px;
+  }
+}
